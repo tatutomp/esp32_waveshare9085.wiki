@@ -10,7 +10,7 @@ ESP32 + Waveshare9085 Display Demo
 * Then Compile and Upload project
 
 
-Verify that resistors B0 and B1 are soldered to like in a picture. 
+Verify that resistors BS0 and BS1 are soldered to 0. 
 ![display](https://user-images.githubusercontent.com/19784222/213542058-833be2d6-11a5-4dd4-8ac2-ae7cc200ae7e.png)
 
 Set wiring as follows. Note some ESP32 boards have different PIN layout.
